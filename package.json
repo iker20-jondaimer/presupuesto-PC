@@ -1,0 +1,16 @@
+{
+  "name": "presupuesto-pc",
+  "version": "1.0.0",
+  "description": "Presupuesto de entradas y salidas",
+  "main": "main.js",
+  "author": "Cristofer",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "33.2.0", "electron-builder": "25.1.8" },
+  "build": {
+    "appId": "com.cristofer.presupuesto",
+    "productName": "Presupuesto",
+    "files": ["main.js", "index.html"],
+    "win": { "target": "nsis" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true }
+  }
+}
